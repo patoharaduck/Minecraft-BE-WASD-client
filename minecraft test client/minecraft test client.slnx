@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="minecraft test client/minecraft test client.vcxproj" Id="a5b23f7a-1504-4d59-9dea-2a9bcd8fd3f2" />
+</Solution>

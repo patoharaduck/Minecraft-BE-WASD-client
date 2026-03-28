@@ -1,0 +1,8 @@
+﻿  dllmain.cpp
+LINK : warning LNK4098: defaultlib 'LIBCMTD' は他のライブラリの使用と競合しています。/NODEFAULTLIB:library を使用してください。
+  コード生成しています。
+  2 of 64 functions ( 3.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    11 functions had inline decision re-evaluated but remain unchanged
+  コード生成が終了しました。
+  minecraft test client.vcxproj -> C:\Users\k04h\Downloads\test client\minecraft test client\x64\Release\minecraft test client.dll
